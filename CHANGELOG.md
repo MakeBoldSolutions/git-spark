@@ -388,12 +388,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Safe shell command execution
 - Security-focused HTML output (CSP headers)
 
-[1.3.2]: https://github.com/MarkHazleton/git-spark/compare/v1.3.1...v1.3.2
-[1.3.1]: https://github.com/MarkHazleton/git-spark/compare/v1.3.0...v1.3.1
-[1.3.0]: https://github.com/MarkHazleton/git-spark/compare/v1.2.0...v1.3.0
-[1.2.0]: https://github.com/MarkHazleton/git-spark/compare/v1.0.263...v1.2.0
-[1.0.263]: https://github.com/MarkHazleton/git-spark/compare/v1.0.221...v1.0.263
-[1.0.221]: https://github.com/MarkHazleton/git-spark/compare/v1.0.183...v1.0.221
-[1.0.183]: https://github.com/MarkHazleton/git-spark/compare/v1.0.170...v1.0.183
-[1.0.170]: https://github.com/MarkHazleton/git-spark/compare/v1.0.0...v1.0.170
-[1.0.0]: https://github.com/MarkHazleton/git-spark/releases/tag/v1.0.0
+[1.3.2]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.3.1...v1.3.2
+[1.3.1]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.2.0...v1.3.0
+[1.2.0]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.0.263...v1.2.0
+[1.0.263]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.0.221...v1.0.263
+[1.0.221]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.0.183...v1.0.221
+[1.0.183]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.0.170...v1.0.183
+[1.0.170]: https://github.com/MakeBoldSolutions/git-spark/compare/v1.0.0...v1.0.170
+[1.0.0]: https://github.com/MakeBoldSolutions/git-spark/releases/tag/v1.0.0

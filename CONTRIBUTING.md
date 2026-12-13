@@ -16,7 +16,7 @@ Thank you for your interest in contributing to Git Spark. This guide helps you g
 ## Quick Start
 
 ```bash
-git clone https://github.com/MarkHazleton/git-spark.git
+git clone https://github.com/MakeBoldSolutions/git-spark.git
 cd git-spark
 npm install
 npm run build
@@ -192,7 +192,7 @@ limitations: {
 
 ## Good First Issues
 
-Look for issues labeled [`good first issue`](https://github.com/MarkHazleton/git-spark/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) on GitHub.
+Look for issues labeled [`good first issue`](https://github.com/MakeBoldSolutions/git-spark/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) on GitHub.
 
 Typical entry points for new contributors:
 
@@ -206,4 +206,4 @@ Typical entry points for new contributors:
 
 ## Questions?
 
-Open a [GitHub Discussion](https://github.com/MarkHazleton/git-spark/discussions) or file an [issue](https://github.com/MarkHazleton/git-spark/issues).
+Open a [GitHub Discussion](https://github.com/MakeBoldSolutions/git-spark/discussions) or file an [issue](https://github.com/MakeBoldSolutions/git-spark/issues).

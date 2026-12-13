@@ -22,10 +22,10 @@
   "homepage": "https://git-spark.makeboldspark.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/markhazleton/git-spark.git"
+    "url": "git+https://github.com/MakeBoldSolutions/git-spark.git"
   },
   "bugs": {
-    "url": "https://github.com/markhazleton/git-spark/issues"
+    "url": "https://github.com/MakeBoldSolutions/git-spark/issues"
   },
   "funding": {
     "type": "github",

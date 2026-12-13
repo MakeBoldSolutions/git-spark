@@ -11,7 +11,7 @@
 
 import { readChangelog, parseReleases } from './changelog-utils.js';
 
-const REPO_URL = 'https://github.com/MarkHazleton/git-spark';
+const REPO_URL = 'https://github.com/MakeBoldSolutions/git-spark';
 
 const version = (process.argv[2] ?? '').replace(/^v/, '');
 if (!version) {

@@ -345,7 +345,7 @@ The wizard guides you through setting days to analyze, output format, and file e
 
 If you experience persistent performance issues:
 
-1. Check [GitHub Issues](https://github.com/MarkHazleton/git-spark/issues) for known issues
+1. Check [GitHub Issues](https://github.com/MakeBoldSolutions/git-spark/issues) for known issues
 2. Run with `--log-level=debug` to diagnose problems
 3. Share performance metrics when reporting issues:
    - Repository size (commits, files, authors)

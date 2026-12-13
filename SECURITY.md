@@ -20,7 +20,7 @@ We take security vulnerabilities seriously and appreciate your efforts to respon
 Instead, please report them using one of the following methods:
 
 1. **GitHub Security Advisories (Preferred)**
-   - Visit <https://github.com/markhazleton/git-spark/security/advisories/new>
+   - Visit <https://github.com/MakeBoldSolutions/git-spark/security/advisories/new>
    - This is the most secure and efficient way to report vulnerabilities
 
 2. **Email**
@@ -165,15 +165,15 @@ Security updates are released as:
 
 Subscribe to releases and security advisories:
 
-- Watch the repository: <https://github.com/markhazleton/git-spark>
-- GitHub Security Advisories: <https://github.com/markhazleton/git-spark/security/advisories>
+- Watch the repository: <https://github.com/MakeBoldSolutions/git-spark>
+- GitHub Security Advisories: <https://github.com/MakeBoldSolutions/git-spark/security/advisories>
 - npm security advisories: <https://www.npmjs.com/package/git-spark>
 
 ## Contact
 
 - **Security Issues**: <mark@markhazleton.com>
-- **GitHub Security**: <https://github.com/markhazleton/git-spark/security/advisories/new>
-- **General Issues**: <https://github.com/markhazleton/git-spark/issues>
+- **GitHub Security**: <https://github.com/MakeBoldSolutions/git-spark/security/advisories/new>
+- **General Issues**: <https://github.com/MakeBoldSolutions/git-spark/issues>
 
 ## Acknowledgments
 
