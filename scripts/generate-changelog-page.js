@@ -18,7 +18,7 @@ import { join } from 'path';
 import MarkdownIt from 'markdown-it';
 import { rootDir, readChangelog, parseReleases } from './changelog-utils.js';
 
-const REPO_URL = 'https://github.com/MarkHazleton/git-spark';
+const REPO_URL = 'https://github.com/MakeBoldSolutions/git-spark';
 const SITE_URL = 'https://git-spark.makeboldspark.com';
 
 const md = new MarkdownIt({ html: false, linkify: false, typographer: false });

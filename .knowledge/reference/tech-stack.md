@@ -32,3 +32,9 @@ Git Spark's technology stack, development workflow, and quality gates — mainta
 - HTML output must be escaped; CSP headers must use SHA-256 hashes (no `unsafe-inline`)
 
 <!-- source: migrated(constitution.md) -->
+
+## Repository and npm Ownership
+
+- Source repository: `MakeBoldSolutions/git-spark`.
+- npm package: `git-spark`, owned by `markhazleton`.
+- The tag-triggered publishing workflow uses the existing `NPM_TOKEN` secret. A GitHub repository transfer does not change the npm package owner or name.

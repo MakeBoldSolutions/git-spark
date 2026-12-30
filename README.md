@@ -10,8 +10,8 @@
 [![npm downloads](https://img.shields.io/npm/dm/git-spark.svg?style=flat-square)](https://www.npmjs.com/package/git-spark)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D26.0.0-brightgreen?style=flat-square)](https://nodejs.org)
-[![GitHub issues](https://img.shields.io/github/issues/MarkHazleton/git-spark.svg?style=flat-square)](https://github.com/MarkHazleton/git-spark/issues)
-[![GitHub stars](https://img.shields.io/github/stars/MarkHazleton/git-spark.svg?style=flat-square)](https://github.com/MarkHazleton/git-spark/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/MakeBoldSolutions/git-spark.svg?style=flat-square)](https://github.com/MakeBoldSolutions/git-spark/issues)
+[![GitHub stars](https://img.shields.io/github/stars/MakeBoldSolutions/git-spark.svg?style=flat-square)](https://github.com/MakeBoldSolutions/git-spark/stargazers)
 
 **Live Site**: [https://git-spark.makeboldspark.com](https://git-spark.makeboldspark.com) •
 **[📖 Documentation](#-documentation)** •
@@ -22,6 +22,9 @@
 </div>
 
 ## About
+
+The source repository is maintained by [MakeBoldSolutions](https://github.com/MakeBoldSolutions/git-spark).
+The npm package [`git-spark`](https://www.npmjs.com/package/git-spark) remains owned by `markhazleton`.
 
 **Live Site**: [https://git-spark.makeboldspark.com](https://git-spark.makeboldspark.com)
 
@@ -673,13 +676,13 @@ npm test -- --testNamePattern="GitSpark"
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [GitHub Issues](https://github.com/MarkHazleton/git-spark/issues) to get started or open a new issue to discuss your ideas.
+We welcome contributions! Please see our [GitHub Issues](https://github.com/MakeBoldSolutions/git-spark/issues) to get started or open a new issue to discuss your ideas.
 
 ### Development Setup
 
 ```bash
 # Clone repository
-git clone https://github.com/MarkHazleton/git-spark.git
+git clone https://github.com/MakeBoldSolutions/git-spark.git
 cd git-spark
 
 # Install dependencies
@@ -746,9 +749,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Documentation**: [GitHub Wiki](https://github.com/MarkHazleton/git-spark/wiki)
-- **Issues**: [GitHub Issues](https://github.com/MarkHazleton/git-spark/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/MarkHazleton/git-spark/discussions)
+- **Documentation**: [GitHub Wiki](https://github.com/MakeBoldSolutions/git-spark/wiki)
+- **Issues**: [GitHub Issues](https://github.com/MakeBoldSolutions/git-spark/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/MakeBoldSolutions/git-spark/discussions)
 - **Email**: [mark@markhazleton.com](mailto:mark@markhazleton.com)
 
 ---

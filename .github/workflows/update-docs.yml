@@ -93,5 +93,5 @@ jobs:
       
       - name: Verify GitHub Pages
         run: |
-          echo "📊 Docs site should be live at: https://markhazleton.github.io/git-spark/"
+          echo "📊 Docs site should be live at: https://makeboldsolutions.github.io/git-spark/"
           echo "🔄 GitHub Pages will automatically deploy the updated docs from the main branch"
