@@ -47,11 +47,6 @@ updates:
         update-types:
           - "minor"
           - "patch"
-    # Ignore specific updates if needed
-    ignore:
-      # Example: ignore major version updates for stable dependencies
-      # - dependency-name: "commander"
-      #   update-types: ["version-update:semver-major"]
 
   # Enable security updates for GitHub Actions
   - package-ecosystem: "github-actions"
